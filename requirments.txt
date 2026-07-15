@@ -1,0 +1,10 @@
+robotframework
+robotframework-seleniumlibrary
+robotframework-requests
+robotframework-jsonlibrary
+robotframework-databaselibrary
+robotframework-faker
+robotframework-pabot
+robotframework-lsp
+selenium
+requests
